@@ -1,0 +1,15 @@
+{
+  "name": "oibsip",
+  "private": true,
+  "description": "Oasis Infobyte web development internship tasks",
+  "license": "MIT",
+  "scripts": {
+    "validate:html": "html-validate index.html \"*/index.html\"",
+    "check:links": "node scripts/check-links.js",
+    "test": "node --test",
+    "check": "npm run validate:html && npm run check:links && npm test"
+  },
+  "devDependencies": {
+    "html-validate": "11.30.0"
+  }
+}

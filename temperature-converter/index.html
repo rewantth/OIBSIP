@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Convert temperatures between Celsius, Fahrenheit and Kelvin.">
+    <title>Temperature converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Temperature converter</h1>
+      <form id="converter" novalidate>
+        <div class="field wide">
+          <label for="value">Value to convert</label>
+          <input type="text" id="value" name="value" placeholder="0" autocomplete="off" aria-describedby="message">
+        </div>
+        <div class="field">
+          <label for="from">From</label>
+          <select id="from" name="from">
+            <option value="celsius" selected>Celsius (°C)</option>
+            <option value="fahrenheit">Fahrenheit (°F)</option>
+            <option value="kelvin">Kelvin (K)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="to">To</label>
+          <select id="to" name="to">
+            <option value="celsius">Celsius (°C)</option>
+            <option value="fahrenheit" selected>Fahrenheit (°F)</option>
+            <option value="kelvin">Kelvin (K)</option>
+          </select>
+        </div>
+        <button type="button" id="swap" class="wide" aria-keyshortcuts="Alt+X">Swap units</button>
+        <button type="reset">Reset</button>
+        <button type="submit">Convert</button>
+        <div class="field wide">
+          <span id="result-label">Result</span>
+          <output id="result" for="value from to" aria-labelledby="result-label"></output>
+          <p id="message" role="status"></p>
+        </div>
+      </form>
+      <p class="hint">Press Enter to save a conversion, Escape to clear the value, Alt+X to swap units.</p>
+      <section class="history" aria-labelledby="history-heading">
+        <h2 id="history-heading">History</h2>
+        <p id="history-empty">Saved conversions appear here and stay in this browser.</p>
+        <ul id="history"></ul>
+        <button type="button" id="clear-history" hidden>Clear history</button>
+      </section>
+      <noscript><p>Turn on JavaScript to use the converter.</p></noscript>
+      <p class="back"><a href="../index.html" target="_top">All tasks</a></p>
+    </main>
+  </body>
+</html>

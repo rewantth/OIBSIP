@@ -1,0 +1,173 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  background: #ed808e;
+  color: #fff;
+}
+
+.card {
+  width: 100%;
+  max-width: 390px;
+  padding: 2rem 1.5rem;
+  background: #0f2cd0;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+  font-size: 1.55rem;
+  text-align: center;
+  color: #ffe600;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+  font-weight: 600;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+input,
+select,
+output,
+button {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.6rem;
+  font: inherit;
+  font-weight: 400;
+  color: #fff;
+  border: 2px solid transparent;
+  border-radius: 6px;
+}
+
+input,
+select,
+output {
+  background: #04727b;
+}
+
+input::placeholder {
+  color: #e0f4f6;
+}
+
+input[aria-invalid="true"] {
+  border-color: #ffe600;
+}
+
+output {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+button {
+  background: #c9092a;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a50722;
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 3px solid #ffe600;
+  outline-offset: 2px;
+}
+
+#message:not(:empty) {
+  color: #ffe600;
+}
+
+#swap {
+  background: #04727b;
+}
+
+#swap:hover {
+  background: #035960;
+}
+
+.hint {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+
+.history {
+  margin-top: 1.5rem;
+}
+
+h2 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  color: #ffe600;
+}
+
+#history {
+  display: grid;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+#history button {
+  background: #0a1f94;
+  font-weight: 400;
+  text-align: left;
+  text-transform: none;
+}
+
+#history button:hover {
+  background: #04727b;
+}
+
+#history:not(:empty) + button {
+  margin-top: 1rem;
+}
+
+.back {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.back a {
+  color: #fff;
+}
+
+a:focus-visible {
+  outline: 3px solid #ffe600;
+  outline-offset: 2px;
+}
+
+noscript p {
+  margin-top: 1rem;
+}
+
+/* Side by side, the unit names get cut off on a phone. */
+@media (max-width: 420px) {
+  .field {
+    grid-column: 1 / -1;
+  }
+}
