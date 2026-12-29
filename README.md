@@ -36,7 +36,7 @@ The portfolio has no server behind it. Sending the form opens your email app wit
 
 ## Checks
 
-You need Node.js 22 or newer.
+You need Node.js 24.8 or newer, or 22.22 or a later 22 release.
 
 ```bash
 npm ci
