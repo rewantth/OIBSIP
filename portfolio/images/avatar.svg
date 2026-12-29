@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <circle cx="120" cy="120" r="120" fill="#161616"/>
+  <circle cx="120" cy="120" r="106" fill="none" stroke="#3dcfd3" stroke-width="4"/>
+  <text x="120" y="145" font-family="Poppins, Arial, sans-serif" font-size="72" font-weight="600" text-anchor="middle" fill="#3dcfd3">VRB</text>
+</svg>

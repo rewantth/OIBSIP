@@ -1,0 +1,286 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #3dcfd3;
+  /* Darker teal for text on light backgrounds, where --primary is unreadable. */
+  --primary-dark: #0b6f73;
+  --dark: #161616;
+  --white: #fff;
+  --muted: #5f5f5f;
+  --light: #f2f2f2;
+  --border: #c9c9c9;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}
+
+body {
+  font-family: "Poppins", system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--dark);
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: var(--primary-dark);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--primary-dark);
+  outline-offset: 2px;
+}
+
+.site-header a:focus-visible {
+  outline-color: var(--primary);
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 1;
+  padding: 0.5rem 1rem;
+  background: var(--white);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.container {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.site-header {
+  background: var(--dark);
+  color: var(--white);
+  padding-bottom: 5rem;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 70% 88%, 0 100%);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 2rem 0;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+nav ul a {
+  color: var(--white);
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+
+nav ul a:hover {
+  color: var(--primary);
+}
+
+h1 {
+  padding: 2rem 0;
+  color: var(--primary);
+  font-size: clamp(1.6rem, 5vw, 2.8rem);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  font: 600 1rem "Poppins", system-ui, sans-serif;
+  text-transform: uppercase;
+  text-decoration: none;
+  background: var(--primary);
+  color: var(--dark);
+  border: 2px solid var(--primary);
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background: var(--dark);
+  color: var(--primary);
+}
+
+section {
+  padding: 4rem 0;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.accent {
+  color: var(--primary-dark);
+}
+
+.muted {
+  font-family: "Lato", system-ui, sans-serif;
+  color: var(--muted);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.avatar {
+  max-width: 100%;
+  height: auto;
+}
+
+.about p {
+  margin-bottom: 1rem;
+}
+
+.social {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.social a {
+  display: inline-block;
+  padding: 0.4rem 1.2rem;
+  background: var(--dark);
+  color: var(--white);
+  border-radius: 2rem;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.social a:hover {
+  background: var(--primary);
+  color: var(--dark);
+}
+
+.section-heading,
+.intro {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.skills {
+  background: var(--light);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  padding: 2rem 1rem;
+  text-align: center;
+  background: var(--white);
+  overflow-wrap: anywhere;
+}
+
+.skills .card {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.skills .card:hover {
+  background: var(--dark);
+  color: var(--white);
+}
+
+.skills .card p {
+  font-family: "Lato", system-ui, sans-serif;
+  font-size: 1.1rem;
+}
+
+.contact .card {
+  background: var(--light);
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 3rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  font: inherit;
+  border: 1px solid var(--border);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.form-actions {
+  text-align: center;
+}
+
+.form-actions p {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .about-grid,
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .about-grid {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .social {
+    justify-content: center;
+  }
+}
