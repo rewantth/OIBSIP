@@ -11,11 +11,13 @@ function buildMailto(to, { name, email, subject, message }) {
 if (typeof document !== "undefined") {
   const form = document.getElementById("contact-form");
 
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const to = form.getAttribute("action").replace("mailto:", "");
-    window.location.href = buildMailto(to, Object.fromEntries(new FormData(form)));
-  });
+  if (form) {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const to = form.getAttribute("action").replace("mailto:", "");
+      window.location.href = buildMailto(to, Object.fromEntries(new FormData(form)));
+    });
+  }
 }
 
 if (typeof module !== "undefined") {
